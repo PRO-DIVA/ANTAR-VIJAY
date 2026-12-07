@@ -35,6 +35,13 @@ The project represents Ravana's ten heads as ten human emotions and weaknesses. 
 | Mada | Pride |
 
 ---
+## 📸 Screenshots
+
+![Home Screen](assets/screenshots/Landing_Page.png)
+
+![Gameplay](assets/screenshots/Game_Play.png)
+
+---
 
 ## 🛠️ Technologies Used
 
