@@ -37,7 +37,7 @@ The project represents Ravana's ten heads as ten human emotions and weaknesses. 
 ---
 ## 📸 Screenshots
 
-![Home Screen](assets/screenshots/Landing_Page.png)
+![Home Screen](assets/screenshots/Landing_page.png)
 
 ![Gameplay](assets/screenshots/Game_Play.png)
 
