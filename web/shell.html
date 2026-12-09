@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANTAR VIJAY — The Victory Within</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; background: #090909; color: #f5dfaa; font-family: Georgia, serif; }
+    body { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    h1 { margin: 12px 0; letter-spacing: .16em; font-size: clamp(20px, 4vw, 34px); text-align: center; }
+    #game-container { width: min(100vw, 1280px); aspect-ratio: 16 / 10; background: #000; box-shadow: 0 0 35px #6b3d12; }
+    canvas { display: block; width: 100%; height: 100%; outline: none; }
+    #status { margin: 12px; color: #c9b58c; font: 14px Arial, sans-serif; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>ANTAR VIJAY</h1>
+  <div id="game-container">
+    <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+  </div>
+  <div id="status">The Victory Within</div>
+  <script>
+    var Module = {
+      canvas: document.getElementById('canvas'),
+      print: (text) => console.log(text),
+      printErr: (text) => console.error(text),
+      setStatus: (text) => { document.getElementById('status').textContent = text; }
+    };
+  </script>
+  {{{ SCRIPT }}}
+  <audio id="arrowfx" preload="auto" src="assets/audio/teer-dhanush-green-screen-videos-effects_UOhEfrtz.wav"></audio>
+  <audio id="titlesong" preload="auto" src="assets/audio/ramayan-title-song-credit-ramanand-sagar_2mNz2RcO.wav"></audio>
+  <audio id="laughfx" preload="auto" src="assets/audio/ravan_laugh.wav"></audio>
+</body>
+</html>
